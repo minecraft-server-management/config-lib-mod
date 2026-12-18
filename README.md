@@ -342,14 +342,6 @@ joinMessage: Welcome!
 
 ---
 
-## Constraints
-
-- The **root config class** may have a private no-arg constructor.
-- **Nested config classes** (used as field types) must have a public no-arg constructor,
-  since SnakeYAML needs to instantiate them during deserialization.
-
----
-
 ## License
 
 [LGPL-3.0](LICENSE)
