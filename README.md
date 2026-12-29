@@ -14,7 +14,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.minecraft-server-management:config-lib:VERSION")
+    implementation("com.github.minecraft-server-management:config-lib-mod:VERSION")
 }
 ```
 
